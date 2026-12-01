@@ -1,0 +1,37 @@
+Task no 1:
+Create account or api
+Task no 2:
+Create Git repository
+Task no 3:
+Create Collab notebook
+Task no 4 :
+I upload the my pdf (grok learning )
+In the output the text is extracted successfully
+task no 5 :
+ in the task 5 split the text into chuncks and generate vector embediing
+give the result 1253 chucks
+task 6:
+create a pinecode index upload the all the chunks
+Task no 7:
+Connect to groq matching chuncks from pinecode answer user question
+Answer the following question in the given pdf
+Task no 08:
+Edit the system prompt 
+There is no problem fix
+Answer the question if the pdf contain information otherwise say sorry
+Task no 9:
+Separate the three pinecode index
+Small
+Medium
+Or large
+3288  when chunck size is 200 chuck overlap  20
+638  chunck size is 200 chuck overlap 100
+1253 chunck size is 200 chuck overlap  50
+Task no 10:
+Test all the pin code index with same question 
+Result : if the given chunk have the data then it give ans otherwise say sorry
+Task 11 :
+Clear personal api keys
+Task 13:
+Upload to git
+
